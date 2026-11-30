@@ -28,10 +28,10 @@ case when aa.burial is not null then aa.burial -- l'un est pour les epandages or
 end enfouissement_dans_24h,
 aa.localizedspreading apport_localise,
 -- Irrigation
-aa.waterquantityaverage eau_qte_moy_mm,
-aa.waterquantitymin eau_qte_min_mm,
-aa.waterquantitymax eau_qte_max_mm,
-aa.waterquantitymedian eau_qte_med_mm,
+aa.waterquantitytotal eau_qte_moy_mm,
+--aa.waterquantitymin eau_qte_min_mm,
+--aa.waterquantitymax eau_qte_max_mm,
+--aa.waterquantitymedian eau_qte_med_mm,
 aa.azotequantity azote_qte_kg_ha,
 -- Paturage
 aa.pasturetype type_paturage,
