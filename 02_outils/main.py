@@ -1051,6 +1051,7 @@ steps = [
     {'source' : 'outils', 'category' : 'outils_can'},
     {'source' : 'outils', 'category' : 'outils_dirodur_0'},
     {'source' : 'outils', 'category' : 'outils_dirodur_1'},
+    {'source' : 'outils', 'category' : 'outils_dirodur_2'},
     {'source' : 'outils', 'category' : 'outils_tableau_de_bord_can'},
     {'source' : 'outils', 'category' : 'outils_dephygraph'}
 ]
